@@ -83,19 +83,19 @@ export function TestimonialsCarousel({ items }: { items: Testimonial[] }) {
           </svg>
         </button>
 
-        <div className="flex gap-1.5">
-          {items.map((_, i) => (
-            <button
-              key={i}
-              type="button"
-              aria-label={`Avis ${i + 1}`}
-              aria-current={i === index}
-              onClick={() => go(i)}
-              className={`h-1 transition-all ${
-                i === index ? "w-8 bg-primary" : "w-4 bg-rule"
-              }`}
+        <div className="flex flex-col items-center gap-2 w-28">
+          <p
+            aria-live="polite"
+            className="headline text-sm text-ink tabular-nums"
+          >
+            {index + 1} <span className="text-rule">/</span> {count}
+          </p>
+          <div className="h-1 w-full bg-rule" aria-hidden="true">
+            <div
+              className="h-full bg-primary transition-all"
+              style={{ width: `${((index + 1) / count) * 100}%` }}
             />
-          ))}
+          </div>
         </div>
 
         <button
