@@ -79,7 +79,7 @@ export default async function CalendrierPage() {
             <div className="mt-10 text-center">
               <Link
                 href="/contact"
-                className="btn hover:bg-primary-dark hover:border-primary-dark"
+                className="btn whitespace-normal sm:whitespace-nowrap hover:bg-primary-dark hover:border-primary-dark"
               >
                 Une autre date ? Nous contacter
                 <span aria-hidden="true">→</span>

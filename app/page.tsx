@@ -140,7 +140,7 @@ export default async function Home() {
                 </li>
               ))}
             </ul>
-            <div className="mt-10 flex flex-col sm:flex-row gap-3">
+            <div className="mt-10 flex flex-col sm:flex-row sm:flex-wrap gap-3">
               <Link
                 href="/contact"
                 className="btn hover:bg-primary-dark hover:border-primary-dark"

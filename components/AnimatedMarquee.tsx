@@ -1,7 +1,6 @@
 import Image, { type StaticImageData } from "next/image";
 
 import img1 from "@/public/frc/2023-12-13.webp";
-import img2 from "@/public/frc/2024-07-18.webp";
 import img3 from "@/public/frc/unnamed.webp";
 import img4 from "@/public/frc/2022-10-22.webp";
 import img5 from "@/public/frc/2024-01-20.webp";
@@ -13,7 +12,6 @@ import img10 from "@/public/frc/unnamed (2).webp";
 
 const allImages: StaticImageData[] = [
   img1,
-  img2,
   img3,
   img4,
   img5,

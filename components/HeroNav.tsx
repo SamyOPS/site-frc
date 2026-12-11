@@ -10,7 +10,6 @@ import { formations, type Formation } from "@/lib/data";
 import { createClient } from "@/lib/supabase/client";
 
 import img1 from "@/public/frc/2023-12-13.webp";
-import img2 from "@/public/frc/2024-07-18.webp";
 import img3 from "@/public/frc/unnamed.webp";
 import img4 from "@/public/frc/2022-10-22.webp";
 import img5 from "@/public/frc/2024-01-20.webp";
@@ -39,7 +38,7 @@ type NavLinkItem = {
   compact?: boolean;
 };
 
-const fallbackImages = [img1, img2, img3, img4, img5, img6, img7, img8, img9, img10];
+const fallbackImages = [img1, img3,img4, img5, img6, img7, img8, img9, img10];
 
 function formationToDropdownItem(
   f: Formation,
